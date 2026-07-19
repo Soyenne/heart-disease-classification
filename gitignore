@@ -1,0 +1,29 @@
+# Adatok (licenc miatt nem verziókövetett)
+data/*.csv
+
+# Keras Tuner kimenetek
+my_dir/
+my_dir_neg/
+*.keras
+*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Graphviz export
+*.gv
+*.dot
+decision_tree_*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
